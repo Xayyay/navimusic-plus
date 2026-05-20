@@ -85,6 +85,10 @@ func (api *Router) routes() http.Handler {
 		api.addKeepAliveRoute(r)
 		api.addInsightsRoute(r)
 
+		if conf.Server.EnableYouTube {
+			api.addYouTubeRoutes(r)
+		}
+
 		r.With(adminOnlyMiddleware).Group(func(r chi.Router) {
 			api.addInspectRoute(r)
 			api.addConfigRoute(r)

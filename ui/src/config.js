@@ -43,6 +43,7 @@ const defaultConfig = {
   separator: '/',
   enableInspect: true,
   pluginsEnabled: true,
+  enableYouTube: false,
 }
 
 let config

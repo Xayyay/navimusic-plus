@@ -140,6 +140,9 @@
         "radio": "Radio"
       }
     },
+    "youtube": {
+      "name": "YouTube Music"
+    },
     "user": {
       "name": "User |||| Users",
       "fields": {
